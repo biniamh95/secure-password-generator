@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Advanced Password Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Password Generator 🔐</h1>
+
+<div class="password-box">
+
+<input type="text" id="password" readonly>
+
+<button onclick="copyPassword()">Copy</button>
+
+</div>
+
+<div class="strength">
+Password Strength: <span id="strength">-</span>
+</div>
+
+<div class="options">
+
+<label>
+<input type="checkbox" id="uppercase"> Uppercase
+</label>
+
+<label>
+<input type="checkbox" id="numbers"> Numbers
+</label>
+
+<label>
+<input type="checkbox" id="symbols"> Symbols
+</label>
+
+</div>
+
+<label>Password Length: <span id="lengthValue">12</span></label>
+
+<input type="range" id="length" min="4" max="30" value="12">
+
+<button onclick="generatePassword()">Generate Password</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
